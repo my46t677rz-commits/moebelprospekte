@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T13:13:19.848Z",
+ "stand": "2026-11-30T15:12:43.534Z",
  "haeuser": [
   {
    "id": "DE-1002",
@@ -47,67 +47,27 @@
    "seiten": []
   },
   {
-   "id": "16dbc993-171a-4adc-be4e-a01694e5c792",
+   "id": "9e46d32b-7d54-4f93-bcc9-89048a5f3be9",
    "haus": "DE-34906053",
-   "titel": "minus 25% auf fast den gesamten Einkauf",
-   "gueltigVon": "2026-11-22T23:00:00.000Z",
-   "gueltigBis": "2026-11-29T22:00:00.000Z",
-   "erstmalsGesehen": "2026-11-23",
+   "titel": "XMAS Trends",
+   "gueltigVon": "2026-11-29T23:00:00.000Z",
+   "gueltigBis": "2026-12-27T22:00:00.000Z",
+   "erstmalsGesehen": "2026-11-30",
    "art": "seiten",
-   "titelbild": "https://content-media.bonial.biz/16dbc993-171a-4adc-be4e-a01694e5c792/preview.jpg",
+   "titelbild": "https://content-media.bonial.biz/9e46d32b-7d54-4f93-bcc9-89048a5f3be9/preview.jpg",
    "filiale": "Eching-Ost",
    "entfernungKm": 24,
    "seiten": [
-    "https://content-media.bonial.biz/413b5c7e-1621-4f25-85e8-a73d573697f4/zoomlarge_page_0.jpg",
-    "https://content-media.bonial.biz/1a6e09e9-a294-4859-9d4a-30b4fff48338/zoomlarge_page_1.jpg",
-    "https://content-media.bonial.biz/ec84853a-a060-4d8a-93d7-abc8175317b1/zoomlarge_page_2.jpg",
-    "https://content-media.bonial.biz/0e0298fd-78c6-44b3-ac28-8f3fe9daa44f/zoomlarge_page_3.jpg",
-    "https://content-media.bonial.biz/4e88a398-e7f4-4a4a-a731-5d544b4a945a/zoomlarge_page_4.jpg",
-    "https://content-media.bonial.biz/1a95f669-ce90-40af-b3b1-5d91671b7a30/zoomlarge_page_5.jpg",
-    "https://content-media.bonial.biz/b7f92fa2-38b6-454d-9e4d-6ece951feecf/zoomlarge_page_6.jpg",
-    "https://content-media.bonial.biz/9f3bd173-87c9-4379-9fe4-2e4685830546/zoomlarge_page_7.jpg",
-    "https://content-media.bonial.biz/90443679-ab42-4e9a-8369-407333920d0a/zoomlarge_page_8.jpg",
-    "https://content-media.bonial.biz/602311c7-aa35-4e86-a833-6081e480278f/zoomlarge_page_9.jpg",
-    "https://content-media.bonial.biz/f02b4df1-95da-4f31-94d5-18eabb5e1d3e/zoomlarge_page_10.jpg",
-    "https://content-media.bonial.biz/f714f54c-710f-45df-974e-1a3bd670f01a/zoomlarge_page_11.jpg",
-    "https://content-media.bonial.biz/8f91cb74-8191-461d-98bc-b737f0516ea8/zoomlarge_page_12.jpg",
-    "https://content-media.bonial.biz/a0bbcbfb-a0bb-4d2b-8565-6d76fab1909a/zoomlarge_page_13.jpg",
-    "https://content-media.bonial.biz/aeef9eaa-8ac7-4db1-8ff0-30dc08df1d86/zoomlarge_page_14.jpg",
-    "https://content-media.bonial.biz/ae42e06d-c81c-4378-8c99-09918108ed2f/zoomlarge_page_15.jpg",
-    "https://content-media.bonial.biz/15e8a9d7-fbd5-4b3b-bde3-f2b2f7db6b4e/zoomlarge_page_16.jpg",
-    "https://content-media.bonial.biz/07a77cdc-8657-423c-97c5-02622b436bfe/zoomlarge_page_17.jpg",
-    "https://content-media.bonial.biz/9ca02ddc-f81b-4eda-ba90-af5d706f441b/zoomlarge_page_18.jpg",
-    "https://content-media.bonial.biz/e05d88f5-c30c-4469-ac3e-3cc87a74dd41/zoomlarge_page_19.jpg",
-    "https://content-media.bonial.biz/e4c672b3-b576-44d0-b2b8-1a073d17ad49/zoomlarge_page_20.jpg",
-    "https://content-media.bonial.biz/a7bb3e32-99c2-4c5d-9d24-81d7d78f7ee7/zoomlarge_page_21.jpg",
-    "https://content-media.bonial.biz/9dbb3e53-65f7-4854-9773-d3dca72286f7/zoomlarge_page_22.jpg",
-    "https://content-media.bonial.biz/acbd02c7-e981-43e2-b4ee-e1d9d71055af/zoomlarge_page_23.jpg"
-   ]
-  },
-  {
-   "id": "601cb458-14c3-40fe-bc89-0c825217633c",
-   "haus": "DE-34906053",
-   "titel": "Black November Angebote",
-   "gueltigVon": "2026-11-01T23:00:00.000Z",
-   "gueltigBis": "2026-11-29T22:00:00.000Z",
-   "erstmalsGesehen": "2026-11-12",
-   "art": "seiten",
-   "titelbild": "https://content-media.bonial.biz/601cb458-14c3-40fe-bc89-0c825217633c/preview.jpg",
-   "filiale": "Eching-Ost",
-   "entfernungKm": 24,
-   "seiten": [
-    "https://content-media.bonial.biz/86a2994b-e6e3-4c09-ad94-401355b80985/zoomlarge_page_0.jpg",
-    "https://content-media.bonial.biz/4aa1176b-8d49-4ca1-8f19-30aeef736d2a/zoomlarge_page_1.jpg",
-    "https://content-media.bonial.biz/de11e7d5-e0ee-4ba6-bb98-ff4d26be40e9/zoomlarge_page_2.jpg",
-    "https://content-media.bonial.biz/6aa65a6a-81eb-42ba-8f00-8a53209b1776/zoomlarge_page_3.jpg",
-    "https://content-media.bonial.biz/8223d6a9-2c39-4275-9f4b-9f7c9ea162ce/zoomlarge_page_4.jpg",
-    "https://content-media.bonial.biz/19ad7942-519c-4afe-b9b6-e0cb98bd3ded/zoomlarge_page_5.jpg",
-    "https://content-media.bonial.biz/278f06c3-f9a1-4d07-a58d-2fca9c7f709e/zoomlarge_page_6.jpg",
-    "https://content-media.bonial.biz/c16bf1b5-a5a1-4364-8b85-be4c3eafe033/zoomlarge_page_7.jpg",
-    "https://content-media.bonial.biz/a38ab63d-011b-435f-b172-66bb4398895d/zoomlarge_page_8.jpg",
-    "https://content-media.bonial.biz/9fe225e3-c325-4cad-b316-f70dc3a24586/zoomlarge_page_9.jpg",
-    "https://content-media.bonial.biz/9bc7d1b5-63da-4368-be7a-3c1db3d75790/zoomlarge_page_10.jpg",
-    "https://content-media.bonial.biz/6bdd59e0-73ee-429a-b873-3871ab994e77/zoomlarge_page_11.jpg"
+    "https://content-media.bonial.biz/8f6d1ff1-d413-460f-bc19-fc33709d7d8a/zoomlarge_page_0.jpg",
+    "https://content-media.bonial.biz/6edb6ee5-8df6-4c20-bf6e-079f27d11b31/zoomlarge_page_1.jpg",
+    "https://content-media.bonial.biz/86cc66fa-26e2-4b53-87c9-d40eea57a79e/zoomlarge_page_2.jpg",
+    "https://content-media.bonial.biz/2c3cddcb-7758-4eef-8a98-0d34ba6b3851/zoomlarge_page_3.jpg",
+    "https://content-media.bonial.biz/78125578-6db7-4140-8f32-4f23f6bdcd41/zoomlarge_page_4.jpg",
+    "https://content-media.bonial.biz/58cb639f-cb96-470a-8b08-15f8d7e9afaa/zoomlarge_page_5.jpg",
+    "https://content-media.bonial.biz/93f28a51-20a3-4146-b21b-ea687c4195a9/zoomlarge_page_6.jpg",
+    "https://content-media.bonial.biz/b7436baf-adf6-466c-9065-a59fb32f130f/zoomlarge_page_7.jpg",
+    "https://content-media.bonial.biz/5aee149a-8dfb-499d-b08c-e564d09b7d12/zoomlarge_page_8.jpg",
+    "https://content-media.bonial.biz/44735093-34cd-4d8d-9412-4a3647df9fdc/zoomlarge_page_9.jpg"
    ]
   },
   {
@@ -157,6 +117,32 @@
     "https://content-media.bonial.biz/b8b3938c-1450-47f4-856e-4b84ab8ac1bb/zoomlarge_page_14.jpg",
     "https://content-media.bonial.biz/ac7b07c3-d2b9-493c-ad5f-1806fc49afb0/zoomlarge_page_15.jpg"
    ]
+  },
+  {
+   "id": "bf37b105-f5c2-4311-be02-7dcf2daf807f",
+   "haus": "DE-34906914",
+   "titel": "TOP DEALS",
+   "gueltigVon": "2026-11-29T23:00:00.000Z",
+   "gueltigBis": "2026-12-13T22:00:00.000Z",
+   "erstmalsGesehen": "2026-11-30",
+   "art": "liste",
+   "titelbild": "https://content-media.bonial.biz/bf37b105-f5c2-4311-be02-7dcf2daf807f/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": []
+  },
+  {
+   "id": "41e9d8ff-19b2-48f3-9f0d-bf6182bb5a99",
+   "haus": "DE-34906914",
+   "titel": "Top Deals für Ihren Haushalt",
+   "gueltigVon": "2026-11-29T23:00:00.000Z",
+   "gueltigBis": "2026-12-17T22:00:00.000Z",
+   "erstmalsGesehen": "2026-11-30",
+   "art": "liste",
+   "titelbild": "https://content-media.bonial.biz/41e9d8ff-19b2-48f3-9f0d-bf6182bb5a99/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": []
   },
   {
    "id": "9d42d354-b297-416b-9a23-119d8c4133a9",
@@ -292,17 +278,22 @@
    "seiten": []
   },
   {
-   "id": "bd780244-aba1-48fd-a1ab-5f4612662da4",
-   "haus": "DE-34906914",
-   "titel": "ABVERKAUF TISCHE & STÜHLE",
-   "gueltigVon": "2026-11-15T23:00:00.000Z",
-   "gueltigBis": "2026-11-29T22:00:00.000Z",
-   "erstmalsGesehen": "2026-11-17",
-   "art": "liste",
-   "titelbild": "https://content-media.bonial.biz/bd780244-aba1-48fd-a1ab-5f4612662da4/preview.jpg",
-   "filiale": "Landshut",
-   "entfernungKm": 29,
-   "seiten": []
+   "id": "3d7164a4-3313-4553-ad14-4487a4a36978",
+   "haus": "DE-34906847",
+   "titel": "Zum Glück gibt´s Segmüller",
+   "gueltigVon": "2026-11-29T23:00:00.000Z",
+   "gueltigBis": "2026-12-22T22:00:00.000Z",
+   "erstmalsGesehen": "2026-11-30",
+   "art": "seiten",
+   "titelbild": "https://content-media.bonial.biz/3d7164a4-3313-4553-ad14-4487a4a36978/preview.jpg",
+   "filiale": "Parsdorf",
+   "entfernungKm": 40,
+   "seiten": [
+    "https://content-media.bonial.biz/e7c2ef14-5b62-440c-8f40-bf9faa10d124/zoomlarge_page_0.jpg",
+    "https://content-media.bonial.biz/74154d4f-4ea4-4ab7-9fb5-da5797e01af9/zoomlarge_page_1.jpg",
+    "https://content-media.bonial.biz/43fe544e-7edd-40f4-b7f4-797b2b03eb35/zoomlarge_page_2.jpg",
+    "https://content-media.bonial.biz/fc3185ee-e8d6-4c63-858b-6cd7f942a86b/zoomlarge_page_3.jpg"
+   ]
   },
   {
    "id": "8863138c-f7a9-481f-b6ba-373321ca4a4b",
@@ -367,68 +358,6 @@
    ]
   },
   {
-   "id": "81a3c3e7-3e9a-4cb9-b2e6-4d4785bc10df",
-   "haus": "DE-34906847",
-   "titel": "Baby Spezial",
-   "gueltigVon": "2026-11-08T23:00:00.000Z",
-   "gueltigBis": "2026-11-29T22:00:00.000Z",
-   "erstmalsGesehen": "2026-11-09",
-   "art": "seiten",
-   "titelbild": "https://content-media.bonial.biz/81a3c3e7-3e9a-4cb9-b2e6-4d4785bc10df/preview.jpg",
-   "filiale": "Parsdorf",
-   "entfernungKm": 40,
-   "seiten": [
-    "https://content-media.bonial.biz/dc927c41-f18c-4af9-8c41-b3d5e043de1b/zoomlarge_page_0.jpg",
-    "https://content-media.bonial.biz/0ebf78f6-10b7-46ba-a681-330967d44e03/zoomlarge_page_1.jpg",
-    "https://content-media.bonial.biz/c7c0db1d-4bf8-4201-854a-a24d50fca7ba/zoomlarge_page_2.jpg",
-    "https://content-media.bonial.biz/0f95902a-3251-4308-9aaa-2687ae289c5d/zoomlarge_page_3.jpg",
-    "https://content-media.bonial.biz/94bf755a-a3b9-40c6-ba11-9aae790ead2d/zoomlarge_page_4.jpg",
-    "https://content-media.bonial.biz/9dc8d98a-84b7-40f7-b75f-ec3c6b4d906b/zoomlarge_page_5.jpg",
-    "https://content-media.bonial.biz/fb8fc214-e69d-45ee-8c8b-ac2ea5b9068b/zoomlarge_page_6.jpg",
-    "https://content-media.bonial.biz/1c70e15c-501f-4a18-835a-65e9dffc3f09/zoomlarge_page_7.jpg",
-    "https://content-media.bonial.biz/bec1aedb-e27c-41a2-90d9-b9885b456a05/zoomlarge_page_8.jpg",
-    "https://content-media.bonial.biz/580ebe47-1ba9-4bb6-a861-02e44ce6b85c/zoomlarge_page_9.jpg",
-    "https://content-media.bonial.biz/ec73d22d-6b4d-4e52-9ac7-9aa079ca3cb1/zoomlarge_page_10.jpg",
-    "https://content-media.bonial.biz/2aca74bf-439a-400d-9e67-2b5f74d48d03/zoomlarge_page_11.jpg",
-    "https://content-media.bonial.biz/2d1fb06a-d9b6-4afa-ab4e-f543702d114d/zoomlarge_page_12.jpg",
-    "https://content-media.bonial.biz/e3a13361-0a89-4634-8f00-bb3dc8f141a6/zoomlarge_page_13.jpg",
-    "https://content-media.bonial.biz/1f877aee-764e-4de8-be04-b36a2842ab16/zoomlarge_page_14.jpg",
-    "https://content-media.bonial.biz/321e01b3-b6b4-4dd2-a8b6-931abfc88362/zoomlarge_page_15.jpg",
-    "https://content-media.bonial.biz/f62c8461-19ff-44ee-8ab2-44bbb12a8e87/zoomlarge_page_16.jpg",
-    "https://content-media.bonial.biz/c9916cf1-bdeb-4a59-9ab9-c0d02490d9d8/zoomlarge_page_17.jpg",
-    "https://content-media.bonial.biz/12c5ecb0-8d6f-4dc7-9ef6-8052c96efae9/zoomlarge_page_18.jpg",
-    "https://content-media.bonial.biz/5b3e3764-2c66-4dc3-9c47-5d59c533e416/zoomlarge_page_19.jpg",
-    "https://content-media.bonial.biz/19eddb17-0000-483d-81c8-28e3bf20a83d/zoomlarge_page_20.jpg",
-    "https://content-media.bonial.biz/60d46eca-4371-4584-a6e4-67b73ec92168/zoomlarge_page_21.jpg",
-    "https://content-media.bonial.biz/e1ee4404-15d0-4ae4-8db3-d73f11539cc9/zoomlarge_page_22.jpg",
-    "https://content-media.bonial.biz/0859059e-50e4-430f-83f0-7f0bb0fb45fd/zoomlarge_page_23.jpg",
-    "https://content-media.bonial.biz/140e5ffe-5758-4329-bad6-8e96e1ee72b9/zoomlarge_page_24.jpg",
-    "https://content-media.bonial.biz/11e459e5-6ff0-4d60-9fb3-6f501fa85943/zoomlarge_page_25.jpg"
-   ]
-  },
-  {
-   "id": "260cd2ad-d011-4254-9bc3-ce2911c72605",
-   "haus": "DE-34906847",
-   "titel": "Ruf Betten Spezial",
-   "gueltigVon": "2026-11-01T23:00:00.000Z",
-   "gueltigBis": "2026-11-29T22:00:00.000Z",
-   "erstmalsGesehen": "2026-11-02",
-   "art": "seiten",
-   "titelbild": "https://content-media.bonial.biz/260cd2ad-d011-4254-9bc3-ce2911c72605/preview.jpg",
-   "filiale": "Parsdorf",
-   "entfernungKm": 40,
-   "seiten": [
-    "https://content-media.bonial.biz/dfc39b7b-2cd8-4115-999a-ca03bba21d0c/zoomlarge_page_0.jpg",
-    "https://content-media.bonial.biz/72f07461-9c80-4b62-9a31-e9eab2854c86/zoomlarge_page_1.jpg",
-    "https://content-media.bonial.biz/66fbd592-543a-49ef-84f0-b442a96a147a/zoomlarge_page_2.jpg",
-    "https://content-media.bonial.biz/164ffcd6-7d55-49cc-b113-52f6677333b5/zoomlarge_page_3.jpg",
-    "https://content-media.bonial.biz/6a6e2284-c13f-4323-9c08-e22bf5af3e96/zoomlarge_page_4.jpg",
-    "https://content-media.bonial.biz/87953d67-5e33-429d-a2c2-505d9d57ef67/zoomlarge_page_5.jpg",
-    "https://content-media.bonial.biz/af0bbe52-bae5-4b33-a2bb-1d3fb9408a14/zoomlarge_page_6.jpg",
-    "https://content-media.bonial.biz/9650afc8-7734-4910-bbc2-1f6fda8e8bc6/zoomlarge_page_7.jpg"
-   ]
-  },
-  {
    "id": "e1a064cb-d254-415f-937a-db279981caac",
    "haus": "DE-34906847",
    "titel": "Küchen Spezial",
@@ -457,19 +386,6 @@
     "https://content-media.bonial.biz/35e6c73a-9f99-4d8f-8c89-8d737cd7f7d9/zoomlarge_page_14.jpg",
     "https://content-media.bonial.biz/b55a2891-2c32-4ab7-bcdb-a705f7b38955/zoomlarge_page_15.jpg"
    ]
-  },
-  {
-   "id": "1d2b8f1a-54a0-4a2f-8995-4684545377c5",
-   "haus": "DE-34906847",
-   "titel": "Leuchten Spezial",
-   "gueltigVon": "2026-10-28T08:30:00.000Z",
-   "gueltigBis": "2026-11-29T22:00:00.000Z",
-   "erstmalsGesehen": "2026-10-28",
-   "art": "liste",
-   "titelbild": "https://content-media.bonial.biz/1d2b8f1a-54a0-4a2f-8995-4684545377c5/preview.jpg",
-   "filiale": "Parsdorf",
-   "entfernungKm": 40,
-   "seiten": []
   },
   {
    "id": "16d24d2c-646e-401e-9a85-2cb65bee0e60",
