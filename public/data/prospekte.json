@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T22:28:35.889Z",
+ "stand": "2026-12-03T03:41:15.249Z",
  "haeuser": [
   {
    "id": "DE-1002",
@@ -116,6 +116,21 @@
     "https://content-media.bonial.biz/8e17267d-1134-43ce-9d6d-0a11f8f78613/zoomlarge_page_13.jpg",
     "https://content-media.bonial.biz/b8b3938c-1450-47f4-856e-4b84ab8ac1bb/zoomlarge_page_14.jpg",
     "https://content-media.bonial.biz/ac7b07c3-d2b9-493c-ad5f-1806fc49afb0/zoomlarge_page_15.jpg"
+   ]
+  },
+  {
+   "id": "9c507114-b5aa-448d-bd70-06f4188d999a",
+   "haus": "DE-34906914",
+   "titel": "Gutschein",
+   "gueltigVon": "2026-12-02T23:00:00.000Z",
+   "gueltigBis": "2026-12-05T22:00:00.000Z",
+   "erstmalsGesehen": "2026-12-03",
+   "art": "seiten",
+   "titelbild": "https://content-media.bonial.biz/9c507114-b5aa-448d-bd70-06f4188d999a/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": [
+    "https://content-media.bonial.biz/22773f34-b950-48c3-973e-f1844b800b5d/zoomlarge_page_0.jpg"
    ]
   },
   {
