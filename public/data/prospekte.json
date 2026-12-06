@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T13:12:06.259Z",
+ "stand": "2026-12-06T13:15:37.672Z",
  "haeuser": [
   {
    "id": "DE-10000002278",
@@ -90,21 +90,21 @@
    ]
   },
   {
-   "id": "e885ff04-b09a-40be-a9f2-2eea11cd9d5e",
+   "id": "2e52cc21-c0de-4296-a16c-8c93e72322f4",
    "haus": "DE-1063",
-   "titel": "Festliche Preise",
+   "titel": "Festlich speisen",
    "gueltigVon": "2026-11-28T23:00:00.000Z",
    "gueltigBis": "2026-12-19T22:00:00.000Z",
-   "erstmalsGesehen": "2026-11-29",
+   "erstmalsGesehen": "2026-12-06",
    "art": "seiten",
-   "titelbild": "https://content-media.bonial.biz/e885ff04-b09a-40be-a9f2-2eea11cd9d5e/preview.jpg",
+   "titelbild": "https://content-media.bonial.biz/2e52cc21-c0de-4296-a16c-8c93e72322f4/preview.jpg",
    "filiale": "Eching",
    "entfernungKm": 24,
    "seiten": [
-    "https://content-media.bonial.biz/e0de8c7d-557f-4e36-957e-9e9c0ad08a3b/zoomlarge_page_0.jpg",
-    "https://content-media.bonial.biz/e4eae347-e457-4275-94ea-18ad08da6351/zoomlarge_page_1.jpg",
-    "https://content-media.bonial.biz/bc6e108f-431e-4f3d-a93d-9960628e2a2f/zoomlarge_page_2.jpg",
-    "https://content-media.bonial.biz/c4fae6cd-0cf9-4615-a948-a948634e2c05/zoomlarge_page_3.jpg"
+    "https://content-media.bonial.biz/73465784-5740-4819-b086-724c53823212/zoomlarge_page_0.jpg",
+    "https://content-media.bonial.biz/ffb1caf6-cbb7-4a99-8d51-ef493284d98e/zoomlarge_page_1.jpg",
+    "https://content-media.bonial.biz/0b35cec3-357d-4f82-82a2-2d7f136d49d3/zoomlarge_page_2.jpg",
+    "https://content-media.bonial.biz/44f74b24-6550-4938-bf74-c652c1a61b44/zoomlarge_page_3.jpg"
    ]
   },
   {
@@ -231,21 +231,6 @@
     "https://content-media.bonial.biz/b576a2ed-4937-409f-bdc4-6eac09dde77b/zoomlarge_page_5.jpg",
     "https://content-media.bonial.biz/1952c77d-9e38-45c4-934c-2f48ed5b0a9e/zoomlarge_page_6.jpg",
     "https://content-media.bonial.biz/1583060f-98f1-4fbe-b82d-7eed66c5b73e/zoomlarge_page_7.jpg"
-   ]
-  },
-  {
-   "id": "9c507114-b5aa-448d-bd70-06f4188d999a",
-   "haus": "DE-34906914",
-   "titel": "Gutschein",
-   "gueltigVon": "2026-12-02T23:00:00.000Z",
-   "gueltigBis": "2026-12-05T22:00:00.000Z",
-   "erstmalsGesehen": "2026-12-03",
-   "art": "seiten",
-   "titelbild": "https://content-media.bonial.biz/9c507114-b5aa-448d-bd70-06f4188d999a/preview.jpg",
-   "filiale": "Landshut",
-   "entfernungKm": 29,
-   "seiten": [
-    "https://content-media.bonial.biz/22773f34-b950-48c3-973e-f1844b800b5d/zoomlarge_page_0.jpg"
    ]
   },
   {
