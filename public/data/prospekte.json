@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T13:15:37.672Z",
+ "stand": "2026-12-07T15:02:11.469Z",
  "haeuser": [
   {
    "id": "DE-10000002278",
@@ -53,14 +53,14 @@
    "seiten": []
   },
   {
-   "id": "ef42c037-7030-483a-a0fb-cdbec9f6f958",
+   "id": "6203bba5-3703-4a31-8f16-625244b2e920",
    "haus": "DE-1002",
-   "titel": "Bis zu 25% Rabatt bei vielen Stofftieren.",
-   "gueltigVon": "2026-11-30T23:00:00.000Z",
-   "gueltigBis": "2026-12-06T23:00:00.000Z",
-   "erstmalsGesehen": "2026-12-01",
+   "titel": "IKEA Family Geschenkkarte 10%",
+   "gueltigVon": "2026-12-06T23:00:00.000Z",
+   "gueltigBis": "2026-12-13T23:00:00.000Z",
+   "erstmalsGesehen": "2026-12-07",
    "art": "liste",
-   "titelbild": "https://content-media.bonial.biz/ef42c037-7030-483a-a0fb-cdbec9f6f958/preview.jpg",
+   "titelbild": "https://content-media.bonial.biz/6203bba5-3703-4a31-8f16-625244b2e920/preview.jpg",
    "filiale": "Eching",
    "entfernungKm": 24,
    "seiten": []
@@ -136,6 +136,32 @@
     "https://content-media.bonial.biz/b8b3938c-1450-47f4-856e-4b84ab8ac1bb/zoomlarge_page_14.jpg",
     "https://content-media.bonial.biz/ac7b07c3-d2b9-493c-ad5f-1806fc49afb0/zoomlarge_page_15.jpg"
    ]
+  },
+  {
+   "id": "dbd82140-6cc3-4c5b-9f06-32026f316729",
+   "haus": "DE-34906914",
+   "titel": "LAGER-RÄUMUNGS-VERKAUF",
+   "gueltigVon": "2026-12-06T23:00:00.000Z",
+   "gueltigBis": "2026-12-20T22:00:00.000Z",
+   "erstmalsGesehen": "2026-12-07",
+   "art": "liste",
+   "titelbild": "https://content-media.bonial.biz/dbd82140-6cc3-4c5b-9f06-32026f316729/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": []
+  },
+  {
+   "id": "29738847-2d9d-4afc-9569-67054348ba75",
+   "haus": "DE-34906914",
+   "titel": "Top Deals für Ihren Haushalt",
+   "gueltigVon": "2026-12-06T23:00:00.000Z",
+   "gueltigBis": "2027-01-17T22:00:00.000Z",
+   "erstmalsGesehen": "2026-12-07",
+   "art": "liste",
+   "titelbild": "https://content-media.bonial.biz/29738847-2d9d-4afc-9569-67054348ba75/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": []
   },
   {
    "id": "4ddf79f8-47a6-4c58-a6c2-f4eaf69a6294",
