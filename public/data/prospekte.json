@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T17:48:53.040Z",
+ "stand": "2026-12-10T19:30:14.664Z",
  "haeuser": [
   {
    "id": "DE-10000002278",
@@ -136,6 +136,34 @@
     "https://content-media.bonial.biz/b8b3938c-1450-47f4-856e-4b84ab8ac1bb/zoomlarge_page_14.jpg",
     "https://content-media.bonial.biz/ac7b07c3-d2b9-493c-ad5f-1806fc49afb0/zoomlarge_page_15.jpg"
    ]
+  },
+  {
+   "id": "0ee5b2ef-26cc-4bfb-b235-22a8411b05fb",
+   "haus": "DE-34906914",
+   "titel": "Griffecke EM KW 50",
+   "gueltigVon": "2026-12-09T23:00:00.000Z",
+   "gueltigBis": "2026-12-12T22:00:00.000Z",
+   "erstmalsGesehen": "2026-12-10",
+   "art": "seiten",
+   "titelbild": "https://content-media.bonial.biz/0ee5b2ef-26cc-4bfb-b235-22a8411b05fb/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": [
+    "https://content-media.bonial.biz/9963e385-6473-465f-8310-c3c09c6360d5/zoomlarge_page_0.jpg"
+   ]
+  },
+  {
+   "id": "8c554717-8c45-4903-bfb4-757e8c8e056f",
+   "haus": "DE-34906914",
+   "titel": "ALLES FÜR DEIN BABY",
+   "gueltigVon": "2026-12-08T23:00:00.000Z",
+   "gueltigBis": "2026-12-22T22:00:00.000Z",
+   "erstmalsGesehen": "2026-12-10",
+   "art": "liste",
+   "titelbild": "https://content-media.bonial.biz/8c554717-8c45-4903-bfb4-757e8c8e056f/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": []
   },
   {
    "id": "dbd82140-6cc3-4c5b-9f06-32026f316729",
