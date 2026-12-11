@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T19:30:14.664Z",
+ "stand": "2026-12-11T20:42:40.803Z",
  "haeuser": [
   {
    "id": "DE-10000002278",
@@ -138,9 +138,49 @@
    ]
   },
   {
+   "id": "bda50b0d-743f-4a0c-b08c-c4d14957d489",
+   "haus": "DE-34906914",
+   "titel": "Die festliche Tafel für Ihre Lieblingsmomente!",
+   "gueltigVon": "2026-12-10T23:00:00.000Z",
+   "gueltigBis": "2027-01-10T22:00:00.000Z",
+   "erstmalsGesehen": "2026-12-11",
+   "art": "seiten",
+   "titelbild": "https://content-media.bonial.biz/bda50b0d-743f-4a0c-b08c-c4d14957d489/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": [
+    "https://content-media.bonial.biz/da4ab7a3-8904-4d10-9c79-d9712ff79cec/zoomlarge_page_0.jpg",
+    "https://content-media.bonial.biz/c9c9b00e-2b66-4de9-894d-4907820a8961/zoomlarge_page_1.jpg",
+    "https://content-media.bonial.biz/18d08a3f-8b1c-4db7-afaf-2eb0cc42cedd/zoomlarge_page_2.jpg",
+    "https://content-media.bonial.biz/9e9ef327-bdb0-4e62-a14c-550baa6aed02/zoomlarge_page_3.jpg",
+    "https://content-media.bonial.biz/a628f5a1-42f6-4205-9ad5-696a2af97a76/zoomlarge_page_4.jpg",
+    "https://content-media.bonial.biz/645f5f0d-7edd-4b3a-a8f5-4231c406bbaf/zoomlarge_page_5.jpg",
+    "https://content-media.bonial.biz/95d6bbbf-2396-4a60-aaad-e9f04f32dfbc/zoomlarge_page_6.jpg",
+    "https://content-media.bonial.biz/5ef8842a-819b-41d5-81b1-2647188e700f/zoomlarge_page_7.jpg"
+   ]
+  },
+  {
+   "id": "135c26f7-5260-4614-b4c8-fd88e8077eff",
+   "haus": "DE-34906914",
+   "titel": "SONDERVERKAUF",
+   "gueltigVon": "2026-12-10T23:00:00.000Z",
+   "gueltigBis": "2026-12-18T22:00:00.000Z",
+   "erstmalsGesehen": "2026-12-11",
+   "art": "seiten",
+   "titelbild": "https://content-media.bonial.biz/135c26f7-5260-4614-b4c8-fd88e8077eff/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": [
+    "https://content-media.bonial.biz/2ff927a9-18a6-4d32-a45b-11e2337ee2d6/zoomlarge_page_0.jpg",
+    "https://content-media.bonial.biz/0f807184-4568-4fef-acd0-ab0c1a700bce/zoomlarge_page_1.jpg",
+    "https://content-media.bonial.biz/feec3131-0ce5-4ee9-9553-50684be238f3/zoomlarge_page_2.jpg",
+    "https://content-media.bonial.biz/a6c1dd5e-8c79-49d1-a49e-4e75b0de2cf4/zoomlarge_page_3.jpg"
+   ]
+  },
+  {
    "id": "0ee5b2ef-26cc-4bfb-b235-22a8411b05fb",
    "haus": "DE-34906914",
-   "titel": "Griffecke EM KW 50",
+   "titel": "Gutschein",
    "gueltigVon": "2026-12-09T23:00:00.000Z",
    "gueltigBis": "2026-12-12T22:00:00.000Z",
    "erstmalsGesehen": "2026-12-10",
@@ -270,7 +310,7 @@
    "haus": "DE-34906914",
    "titel": "XXXLUTZ wünscht frohe Weihnachten",
    "gueltigVon": "2026-12-04T23:00:00.000Z",
-   "gueltigBis": "2026-12-18T22:00:00.000Z",
+   "gueltigBis": "2026-12-20T22:00:00.000Z",
    "erstmalsGesehen": "2026-12-05",
    "art": "seiten",
    "titelbild": "https://content-media.bonial.biz/af4477e8-8b66-4f95-b9d9-d8dfa6dd2ccf/preview.jpg",
