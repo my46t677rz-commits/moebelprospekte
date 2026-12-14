@@ -1,12 +1,6 @@
 {
- "stand": "2026-12-13T18:58:21.601Z",
+ "stand": "2026-12-14T20:41:34.675Z",
  "haeuser": [
-  {
-   "id": "DE-10000002278",
-   "name": "LIEBHERR",
-   "logo": "https://publisher-media.bonial.biz/publisher-logos/f2a319c0-6697-48c8-8d12-8b59015b0362.jpg?impolicy=128x128",
-   "entfernungKm": 4
-  },
   {
    "id": "DE-1002",
    "name": "IKEA",
@@ -40,27 +34,14 @@
  ],
  "prospekte": [
   {
-   "id": "4b439020-ce92-40ee-a1e5-4f79ff823be4",
-   "haus": "DE-10000002278",
-   "titel": "Qualität. Fürs Leben gemacht.",
-   "gueltigVon": "2026-11-30T23:00:00.000Z",
-   "gueltigBis": "2026-12-13T22:00:00.000Z",
-   "erstmalsGesehen": "2026-12-05",
-   "art": "liste",
-   "titelbild": "https://content-media.bonial.biz/4b439020-ce92-40ee-a1e5-4f79ff823be4/preview.jpg",
-   "filiale": "Reichertshausen / Au",
-   "entfernungKm": 4,
-   "seiten": []
-  },
-  {
-   "id": "6203bba5-3703-4a31-8f16-625244b2e920",
+   "id": "d9119576-a1aa-4d25-bde0-592aa34c393c",
    "haus": "DE-1002",
-   "titel": "IKEA Family Geschenkkarte 10%",
-   "gueltigVon": "2026-12-06T23:00:00.000Z",
-   "gueltigBis": "2026-12-13T23:00:00.000Z",
-   "erstmalsGesehen": "2026-12-07",
+   "titel": "Im Restaurant essen, danach sparen.",
+   "gueltigVon": "2026-12-13T23:00:00.000Z",
+   "gueltigBis": "2026-12-20T23:00:00.000Z",
+   "erstmalsGesehen": "2026-12-14",
    "art": "liste",
-   "titelbild": "https://content-media.bonial.biz/6203bba5-3703-4a31-8f16-625244b2e920/preview.jpg",
+   "titelbild": "https://content-media.bonial.biz/d9119576-a1aa-4d25-bde0-592aa34c393c/preview.jpg",
    "filiale": "Eching",
    "entfernungKm": 24,
    "seiten": []
@@ -136,6 +117,19 @@
     "https://content-media.bonial.biz/b8b3938c-1450-47f4-856e-4b84ab8ac1bb/zoomlarge_page_14.jpg",
     "https://content-media.bonial.biz/ac7b07c3-d2b9-493c-ad5f-1806fc49afb0/zoomlarge_page_15.jpg"
    ]
+  },
+  {
+   "id": "5984f338-7883-4822-a4d9-839f09628236",
+   "haus": "DE-34906914",
+   "titel": "TOP DEALS",
+   "gueltigVon": "2026-12-13T23:00:00.000Z",
+   "gueltigBis": "2026-12-27T22:00:00.000Z",
+   "erstmalsGesehen": "2026-12-14",
+   "art": "liste",
+   "titelbild": "https://content-media.bonial.biz/5984f338-7883-4822-a4d9-839f09628236/preview.jpg",
+   "filiale": "Landshut",
+   "entfernungKm": 29,
+   "seiten": []
   },
   {
    "id": "fa50d833-7ed0-4663-bf0c-34bead412c61",
@@ -346,32 +340,6 @@
     "https://content-media.bonial.biz/1952c77d-9e38-45c4-934c-2f48ed5b0a9e/zoomlarge_page_6.jpg",
     "https://content-media.bonial.biz/1583060f-98f1-4fbe-b82d-7eed66c5b73e/zoomlarge_page_7.jpg"
    ]
-  },
-  {
-   "id": "89c8d841-3b46-4e61-99d9-082f38cfd86c",
-   "haus": "DE-34906914",
-   "titel": "ABVERKAUF TISCHE & STÜHLE",
-   "gueltigVon": "2026-11-29T23:00:00.000Z",
-   "gueltigBis": "2026-12-13T22:00:00.000Z",
-   "erstmalsGesehen": "2026-12-01",
-   "art": "liste",
-   "titelbild": "https://content-media.bonial.biz/89c8d841-3b46-4e61-99d9-082f38cfd86c/preview.jpg",
-   "filiale": "Landshut",
-   "entfernungKm": 29,
-   "seiten": []
-  },
-  {
-   "id": "bf37b105-f5c2-4311-be02-7dcf2daf807f",
-   "haus": "DE-34906914",
-   "titel": "TOP DEALS",
-   "gueltigVon": "2026-11-29T23:00:00.000Z",
-   "gueltigBis": "2026-12-13T22:00:00.000Z",
-   "erstmalsGesehen": "2026-11-30",
-   "art": "liste",
-   "titelbild": "https://content-media.bonial.biz/bf37b105-f5c2-4311-be02-7dcf2daf807f/preview.jpg",
-   "filiale": "Landshut",
-   "entfernungKm": 29,
-   "seiten": []
   },
   {
    "id": "41e9d8ff-19b2-48f3-9f0d-bf6182bb5a99",
