@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T10:53:45.567Z",
+ "stand": "2026-12-18T10:27:49.743Z",
  "haeuser": [
   {
    "id": "DE-1002",
@@ -355,19 +355,6 @@
     "https://content-media.bonial.biz/1952c77d-9e38-45c4-934c-2f48ed5b0a9e/zoomlarge_page_6.jpg",
     "https://content-media.bonial.biz/1583060f-98f1-4fbe-b82d-7eed66c5b73e/zoomlarge_page_7.jpg"
    ]
-  },
-  {
-   "id": "41e9d8ff-19b2-48f3-9f0d-bf6182bb5a99",
-   "haus": "DE-34906914",
-   "titel": "Top Deals für Ihren Haushalt",
-   "gueltigVon": "2026-11-29T23:00:00.000Z",
-   "gueltigBis": "2026-12-17T22:00:00.000Z",
-   "erstmalsGesehen": "2026-11-30",
-   "art": "liste",
-   "titelbild": "https://content-media.bonial.biz/41e9d8ff-19b2-48f3-9f0d-bf6182bb5a99/preview.jpg",
-   "filiale": "Landshut",
-   "entfernungKm": 29,
-   "seiten": []
   },
   {
    "id": "1ba3d315-8b88-4c22-9fcf-9d5eb0a2092e",
